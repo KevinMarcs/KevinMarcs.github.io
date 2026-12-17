@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Marcacini · o que eu construí · .MARC</title>
+<meta name="description" content="Automação com IA para negócios locais, de Rio Verde (GO): fluxos no n8n, o produto MARC Clinic, código aberto e o site da .MARC.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kevin Marcacini · o que eu construí">
+<meta property="og:description" content="Fluxos no n8n, o produto MARC Clinic, código aberto e o site da .MARC.">
+<meta property="og:url" content="https://kevinmarcs.github.io/">
+<meta property="og:image" content="https://kevinmarcs.github.io/img/capa.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="600">
+<link rel="canonical" href="https://kevinmarcs.github.io/">
+<link rel="preload" href="marca/Inter-Variable.woff2?v=12" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css?v=12">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <mask id="ml" maskUnits="userSpaceOnUse" x="0" y="0" width="2370" height="453"><image href="marca/letras-marc-original.png?v=12" x="0" y="0" width="2370" height="453"/></mask>
+ <g id="L"><rect x="-594.2" y="116.4" width="275.1" height="275.1" fill="#001ffe"/><rect x="0" y="0" width="2370" height="453" fill="currentColor" mask="url(#ml)"/></g>
+ <symbol id="seta" viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="x" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</defs></svg>
+<div class="miolo">
+  <header class="topo">
+    <div class="topo-id">
+      <svg class="logo" viewBox="-594.2 13 2955.2 415" role="img" aria-label=".MARC"><use href="#L"/></svg>
+      <h1>Kevin Marcacini</h1>
+      <p class="funcao">Founder da .MARC Tecnologia</p>
+      <p class="apoio">Automação com IA para negócios locais, de Rio Verde (GO). Abaixo, o que eu construí: fluxos no n8n, um produto para clínicas, código aberto e o site da empresa.</p>
+    </div>
+    <div class="topo-links">
+      <p class="redes-topo">
+        <a class="pilula-link" href="https://github.com/KevinMarcs">GitHub</a>
+        <a class="pilula-link" href="https://www.linkedin.com/in/kevin-marcacini-4a6b09148/">LinkedIn</a>
+        <a class="pilula-link" href="https://www.instagram.com/grupomarcacini">Instagram</a>
+      </p>
+      <nav class="indice" aria-label="Seções da página">
+        <a href="#automacoes">Automações n8n</a>
+        <a href="#clinic">MARC Clinic</a>
+        <a href="#codigo-aberto">Código aberto</a>
+        <a href="#site-marc">Site da .MARC</a>
+        <a href="#redes">Redes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+  <section class="sec" id="automacoes" aria-labelledby="t-automacoes">
+    <header class="cab"><h2 id="t-automacoes">Automações n8n</h2>
+      <div class="cab-linha"><p>Fluxos que eu montei no n8n; três rodaram em produção. Clique num cartão para ver o fluxo andar, etapa por etapa.</p></div></header>
+    <div class="grade" id="fluxos"><noscript><p class="sem-js">Esta seção desenha os fluxos com JavaScript.</p></noscript></div>
+    <div class="legenda">
+      <p><strong>Rodou em produção</strong>: o n8n registrou execuções de produção concluídas. <strong>Protótipo</strong>: desenho completo, sem sinal de que rodou. <strong>N nós</strong>: tamanho do workflow original; o desenho junta os nós em etapas.</p>
+      <p>Desenho simplificado: cada bloco reúne nós do workflow original. Credenciais, comandos e endereços ficaram de fora.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinic" aria-labelledby="t-clinic">
+    <header class="cab"><h2 id="t-clinic">MARC Clinic</h2>
+      <div class="cab-linha"><p>Atendimento pelo WhatsApp para clínicas, com inteligência artificial. É o produto da .MARC.</p><span class="pilula p-proto">Em construção · abre em fevereiro de 2027</span></div></header>
+    <div class="clinic">
+      <div class="clinic-texto">
+        <ul class="itens">
+          <li>Atende o paciente 24 horas, só com o que a clínica autorizou: responde, marca, remarca e confirma.</li>
+          <li>O que foge disso vai para a recepção, com o histórico da conversa.</li>
+          <li>Confirma e lembra a consulta; quando alguém desmarca, oferece o horário para quem está na lista de espera.</li>
+          <li>Convida de volta o paciente que sumiu, e quem responde SAIR não recebe mais.</li>
+          <li>A clínica acompanha tudo num painel: agenda do dia, conversas e lista de espera.</li>
+        </ul>
+        <p><a class="botao" href="https://grupomarcacini.com.br/clinic/">Ver a página do produto <svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a></p>
+      </div>
+      <div class="clinic-telas">
+        <button type="button" class="tela spot" data-tela="painel" aria-label="Ampliar: painel da MARC Clinic"><img src="img/clinic-painel.webp?v=12" width="1600" height="1074" alt="Painel de demonstração da MARC Clinic: agenda do dia com consultas fictícias e o calendário do mês." decoding="async" loading="lazy"></button>
+        <div class="celulares">
+          <button type="button" class="tela cel spot" data-tela="conversa" aria-label="Ampliar: conversa de atendimento"><img src="img/clinic-conversa.webp?v=12" width="640" height="1388" alt="Tela de celular com uma conversa de atendimento pelo WhatsApp, com dados de demonstração" decoding="async" loading="lazy"></button>
+          <button type="button" class="tela cel spot" data-tela="reativacao" aria-label="Ampliar: mensagem de reativação"><img src="img/clinic-reativacao.webp?v=12" width="640" height="1388" alt="Tela de celular com a mensagem que convida de volta o paciente que sumiu, com dados de demonstração" decoding="async" loading="lazy"></button>
+          <p class="leg-telas" id="legenda-telas">Telas de demonstração, com nomes fictícios (dez/2026). O painel ainda vai mudar antes da abertura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="codigo-aberto" aria-labelledby="t-codigo">
+    <header class="cab"><h2 id="t-codigo">Código aberto</h2>
+      <div class="cab-linha"><p>Cinco projetos públicos no GitHub, todos com licença MIT, abertos em dezembro de 2026.</p></div></header>
+    <div class="regua">
+      <a class="linha" href="https://github.com/KevinMarcs/marctype"><span class="l-corpo"><span class="l-nome">MarcType</span><span class="l-txt">Ditado por voz no Windows: segure Alt+1, fale, e o texto entra onde está o cursor.</span><span class="l-tags">JavaScript · Electron · testes no GitHub Actions · tutorial em EN, PT e ES</span></span><svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a>
+      <a class="linha" href="https://github.com/KevinMarcs/local-lead-prospector"><span class="l-corpo"><span class="l-nome">Local Lead Prospector</span><span class="l-txt">Encontra empresas no Google Places, pontua a presença digital de cada uma e acompanha o funil de contato. O envio por WhatsApp vem desligado.</span><span class="l-tags">JavaScript · testes no GitHub Actions · tutorial em EN, PT e ES</span></span><svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a>
+      <a class="linha" href="https://github.com/KevinMarcs/shorts-autopilot"><span class="l-corpo"><span class="l-nome">Shorts Autopilot</span><span class="l-txt">Transforma um tema num Short vertical pronto: roteiro com Claude, narração, imagens, montagem e legenda.</span><span class="l-tags">Python · ffmpeg · testes no GitHub Actions · tutorial em EN, PT e ES</span></span><svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a>
+      <a class="linha" href="https://github.com/KevinMarcs/clips-autopilot"><span class="l-corpo"><span class="l-nome">Clips Autopilot</span><span class="l-txt">Corta vídeo longo em clipes verticais legendados, com o enquadramento seguindo o rosto de quem fala.</span><span class="l-tags">Python · n8n · ffmpeg · testes no GitHub Actions · tutorial em EN, PT e ES</span></span><svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a>
+      <a class="linha" href="https://github.com/KevinMarcs/marc-mods"><span class="l-corpo"><span class="l-nome">marc-mods</span><span class="l-txt">Três mods para o app do Claude: editar o .env sem o conteúdo passar pelo modelo, ligar e desligar MCP por pasta e próximos passos sob demanda.</span><span class="l-tags">TypeScript · plugin do Claude Code</span></span><svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a>
+    </div>
+  </section>
+
+  <section class="sec" id="site-marc" aria-labelledby="t-site">
+    <header class="cab"><h2 id="t-site">Site da .MARC</h2>
+      <div class="cab-linha"><p>O site da empresa, feito à mão em HTML, CSS e JavaScript, com modo claro e escuro.</p><span class="pilula p-prod">No ar</span></div></header>
+    <div class="site">
+      <div class="site-texto"><p><a class="botao" href="https://grupomarcacini.com.br/">Abrir grupomarcacini.com.br <svg class="seta" viewBox="0 0 20 20" aria-hidden="true"><use href="#seta"/></svg></a></p></div>
+      <div class="site-telas">
+        <div class="moldura spot"><img src="img/site-marc.webp?v=12" width="1600" height="1000" alt="Página inicial do site da .MARC no computador, em modo claro" decoding="async" loading="lazy"></div>
+        <img class="site-cel" src="img/site-marc-cel.webp?v=12" width="520" height="1126" alt="A mesma página do site da .MARC no celular" decoding="async" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="redes" aria-labelledby="t-redes">
+    <header class="cab"><h2 id="t-redes">Redes</h2>
+      <div class="cab-linha"><p>Onde a .MARC publica o que está construindo.</p></div></header>
+    <div class="redes">
+      <a class="rede" href="https://www.instagram.com/grupomarcacini"><span class="r-rot">Instagram</span><span class="r-end">@grupomarcacini</span></a>
+      <a class="rede" href="https://www.linkedin.com/company/grupomarcacini"><span class="r-rot">LinkedIn, página da .MARC</span><span class="r-end">/company/grupomarcacini</span></a>
+      <a class="rede" href="https://github.com/KevinMarcs"><span class="r-rot">GitHub</span><span class="r-end">KevinMarcs</span></a>
+    </div>
+  </section>
+  </main>
+
+  <footer class="rodape">
+    <svg class="logo" viewBox="-594.2 13 2955.2 415" role="img" aria-label=".MARC"><use href="#L"/></svg>
+  </footer>
+</div>
+
+<dialog id="modal" class="modal" aria-labelledby="m-t">
+  <div class="m-in">
+    <div class="m-topo"><h2 class="m-titulo" id="m-t"></h2><button type="button" class="m-fechar" aria-label="Fechar"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#x"/></svg></button></div>
+    <div class="m-corpo"></div>
+  </div>
+</dialog>
+<script src="fluxos.js?v=12"></script>
+<script src="efeitos.js?v=12"></script>
+<script src="animacao.js?v=12"></script>
+</body>
+</html>
